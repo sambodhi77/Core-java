@@ -13,6 +13,7 @@ public class VowelConsonant {
         else
         {
             System.out.println(ch+"is consonant");
+            sc.close();
         }
     }
 }

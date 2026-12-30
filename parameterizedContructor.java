@@ -16,6 +16,7 @@ public class parameterizedContructor {
                 int b = sc.nextInt();
                 parameterizedContructor obj = new parameterizedContructor(a,b);
                 obj.add();
+                sc.close();
 
             }
 
